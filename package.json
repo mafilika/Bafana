@@ -1,0 +1,10 @@
+{
+  "name": "bafana-electrical-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bafana Electrical website - static frontend + Netlify Functions + Netlify Blobs (no external database)",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "netlify dev" },
+  "dependencies": { "@netlify/blobs": "^8.1.0" }
+}
