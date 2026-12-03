@@ -1,0 +1,96 @@
+// Default content from the Bafana Electrical business card. Anything not on the card is left blank or is a placeholder.
+export const DEFAULT_SITE = {
+  business: {
+    name: "Bafana Electrical Supplier and Projects",
+    shortName: "Bafana Electrical",
+    tagline: "Powering Solutions. Building Trust.",
+    contactName: "Dale",
+    phone: "061 389 9718",
+    phone2: "",
+    whatsapp: "27613899718",
+    whatsappMessage: "Hello Bafana Electrical, I found your website and would like to enquire about your electrical services. Please assist me with a quotation.",
+    email: "bafanaelectricalsup@gmail.com",
+    address: "",
+    areas: [],
+    hours: "",
+  },
+  social: { facebook: "", instagram: "", tiktok: "", linkedin: "" },
+  home: {
+    heroTitle: "Powering Solutions. Building Trust.",
+    heroText: "Electrical services, maintenance, repairs, fault finding, installation and COC. Call or WhatsApp Bafana Electrical Supplier and Projects to discuss your job and request a quotation.",
+    heroImage: "",
+    why: [
+      "Six services, one contact: Electrical services, maintenance, repairs, fault finding, installation and COC.",
+      "Straightforward quotations: Tell us what you need and we will respond with a clear quote.",
+      "Direct contact: Call, WhatsApp or email and speak to Dale about your job.",
+      "Solutions and trust: Our promise is in our name: powering solutions, building trust.",
+    ],
+    ctaTitle: "Need an electrician or electrical supplier?",
+    ctaText: "Call or WhatsApp us, or send your details online and we will get back to you.",
+  },
+  about: {
+    intro: "Bafana Electrical Supplier and Projects offers electrical services, maintenance, repairs, fault finding, installation and COC services. Our motto is Powering Solutions. Building Trust. [Add your own company story in the admin dashboard.]",
+    mission: "To power our customers with reliable electrical solutions and to build trust through honest, dependable service.",
+    vision: "To be the electrical supplier and projects company customers trust first and recommend to others.",
+    values: [
+      "Trust: We build relationships by doing what we say we will do.",
+      "Solutions: We focus on solving your electrical problem properly.",
+      "Safety: Electrical work is done with care for people and property.",
+      "Reliability: We communicate clearly and keep our word.",
+      "Customer satisfaction: A job done well is our measure of success.",
+    ],
+    why: [
+      "Electrical services, repairs, fault finding, installation and COC from one contact",
+      "Quotations by phone, WhatsApp, email or online form",
+      "A business built on the promise of powering solutions and building trust",
+    ],
+  },
+  seo: {
+    analyticsId: "",
+    home: { title: "Bafana Electrical Supplier and Projects | Electrical Services, Repairs, Fault Finding & COC", description: "Electrical services, maintenance, repairs, fault finding, installation and COC from Bafana Electrical Supplier and Projects. Call or WhatsApp for a quotation." },
+    about: { title: "About Bafana Electrical Supplier and Projects | Powering Solutions. Building Trust.", description: "Bafana Electrical Supplier and Projects provides electrical services, maintenance, repairs, fault finding, installation and COC with a focus on trust." },
+    services: { title: "Electrical Services, Repairs, Fault Finding, Installation & COC | Bafana Electrical", description: "Electrical services, maintenance, repairs, fault finding, installation and COC. Request a quotation from Bafana Electrical." },
+    projects: { title: "Our Projects | Bafana Electrical Supplier and Projects", description: "See electrical projects, installations and repairs by Bafana Electrical Supplier and Projects." },
+    contact: { title: "Contact & Request a Quote | Bafana Electrical Supplier and Projects", description: "Call or WhatsApp 061 389 9718 or email bafanaelectricalsup@gmail.com to request an electrical quotation." },
+  },
+  settings: { siteUrl: "" },
+};
+
+const svc = (slug, title, summary, description, benefits) => ({
+  kind: "services",
+  data: { slug, title, summary, description, benefits, image: "", whatsappMessage: `Hello Bafana Electrical, I would like a quotation for ${title.toLowerCase()}.` },
+});
+
+export const DEFAULT_ITEMS = [
+  svc("electrical-services", "Electrical Services", "General electrical services for homes and properties.",
+    "We provide electrical services for homes and properties. Tell us what you need done and we will advise you and provide a quotation.",
+    ["General electrical work", "Advice on what your job needs", "Clear quotation before work starts", "Contact us by phone, WhatsApp or email"]),
+  svc("maintenance", "Maintenance", "Electrical maintenance to keep your installation working reliably.",
+    "Regular electrical maintenance helps keep your installation in good working order. Get in touch to discuss maintenance for your home or property.",
+    ["Electrical maintenance for homes and properties", "Keeps your installation in good order", "Planned or as-needed visits", "Clear quotation"]),
+  svc("repairs", "Repairs", "Repairs to faulty electrical equipment and wiring.",
+    "When something electrical stops working, we repair it. Describe the problem and where you are, and we will get back to you.",
+    ["Repairs to electrical faults", "Describe the problem for a quick response", "Neat, careful workmanship", "Clear quotation"]),
+  svc("fault-finding", "Fault Finding", "Tracing and fixing the cause of electrical problems.",
+    "We trace electrical faults so the real cause is found and fixed. If something keeps tripping or has stopped working, send us the details.",
+    ["Tracing the cause of electrical faults", "Helps avoid repeat problems", "Residential and property work", "Clear quotation"]),
+  svc("installation", "Installation", "Electrical installations for homes and properties.",
+    "We carry out electrical installations for homes and properties, including new work and additions. Tell us about your project and we will quote you.",
+    ["New electrical installations", "Additions and upgrades", "Planned to suit your property", "Clear quotation"]),
+  svc("coc", "COC (Certificate of Compliance)", "COC services for electrical installations.",
+    "We offer COC services for electrical installations. A Certificate of Compliance relates to the safety of an electrical installation. Contact us to discuss what your property needs.",
+    ["COC services", "Guidance on what your property needs", "Contact Dale to get started", "Clear quotation"]),
+  ...["Electrical Services", "Maintenance", "Repairs", "Fault Finding", "Installation", "COC (Certificate of Compliance)"].map((c) => ({
+    kind: "projects",
+    data: { title: `Sample ${c.replace(/ \(.*\)/, "")} project (placeholder)`, category: c, description: "Placeholder entry. Replace this with a real project and photos in the admin dashboard.", location: "", completed: "", images: [], placeholder: true },
+  })),
+  ...[
+    ["What services does Bafana Electrical Supplier and Projects offer?", "We offer electrical services, maintenance, repairs, fault finding, installation and COC services."],
+    ["Do you do fault finding?", "Yes. We trace electrical faults and fix the cause. Send us a description of the problem and your location."],
+    ["Do you do electrical repairs and maintenance?", "Yes. We repair electrical faults and carry out maintenance for homes and properties."],
+    ["Do you do electrical installations?", "Yes. We carry out electrical installations. Tell us about your project and we will provide a quotation."],
+    ["Can you help with a COC?", "Yes. COC is one of our services. Contact us to discuss what your property needs."],
+    ["How do I request a quotation?", "Use the quotation form on the Contact page, call or WhatsApp 061 389 9718, or email bafanaelectricalsup@gmail.com."],
+    ["Which areas do you service?", "Please contact us with your location and we will confirm whether we can assist."],
+  ].map(([question, answer]) => ({ kind: "faqs", data: { question, answer } })),
+];
